@@ -85,3 +85,8 @@ pyinstaller --noconfirm --clean --onefile --windowed --icon=eptal_emoji.ico --na
 ## Лицензия
 
 Проект распространяется по лицензии GPL-3.0. См. файл [LICENSE](LICENSE).
+
+## Автор
+- Разработчик: [sopelkavnosu](https://github.com/sopelkavnosu)
+
+Если вы используете этот проект, пожалуйста, сохраняйте упоминание автора и текст лицензии.
